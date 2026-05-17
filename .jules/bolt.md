@@ -1,0 +1,3 @@
+## 2025-05-17 - Relative paths for repository assets
+**Learning:** Using absolute URLs to `raw.githubusercontent.com` for assets within the same repository can be an anti-pattern. It introduces unnecessary DNS lookups and external requests. GitHub's renderer handles relative paths more efficiently by using internal routing and optimized caching. Additionally, attempting to re-save/optimize GIFs with basic tools (like Pillow without specific optimizations) can often lead to significantly larger file sizes due to loss of the original's optimized palette and frame differencing.
+**Action:** Prefer relative paths for internal assets. Always benchmark GIF optimizations as they are counter-intuitive.
