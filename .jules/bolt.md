@@ -1,0 +1,3 @@
+## 2026-05-18 - [Inefficient GIF Optimization with Pillow]
+**Learning:** Attempting to optimize an existing animated GIF using standard Pillow `optimize=True` or converting to WebP with default quality settings significantly increased the file size (from ~890KB to >2MB). This suggests the source GIF was already highly optimized or contains structural characteristics (like specific disposal methods or local palettes) that standard re-saving tools don't handle efficiently without specialized parameters.
+**Action:** Always measure the output size when re-saving assets. If standard optimizations fail, prefer delivery optimizations like using relative paths to reduce connection overhead instead of forcing asset compression that backfires.
