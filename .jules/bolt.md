@@ -1,0 +1,3 @@
+## 2025-05-19 - GIF Optimization and Asset Loading
+**Learning:** Standard Pillow optimization (`optimize=True`) and WebP conversion for the project's header animated GIF resulted in a significant file size increase (from ~890KB to >37MB and ~2.3MB respectively). This suggests the asset is already highly optimized or uses disposal methods that simple re-saving doesn't handle efficiently. Additionally, using absolute GitHub raw URLs for internal assets adds unnecessary DNS lookups and latency.
+**Action:** Prefer relative paths for internal assets in README.md. Always verify that "optimizing" an image actually reduces its size before committing changes.
