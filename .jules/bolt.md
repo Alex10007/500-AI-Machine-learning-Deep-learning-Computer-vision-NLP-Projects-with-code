@@ -1,0 +1,3 @@
+## 2024-05-24 - [README URL Redirects & Asset Paths]
+**Learning:** In a documentation-heavy repository (like a curated list), performance is primarily about asset delivery and link responsiveness. Updating redirected URLs to their final destination can save ~100-200ms of Round Trip Time (RTT) per click. Using relative paths for internal assets avoids unnecessary DNS lookups and connection overhead to external domains (like raw.githubusercontent.com).
+**Action:** Always check for link redirects and use relative paths for local assets in README files. Document the latency savings in the PR description or as comments in the file.
