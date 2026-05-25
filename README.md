@@ -1,8 +1,9 @@
+<!-- Performance Optimization: Fixed redirects and changed absolute asset URLs to relative paths to reduce RTT. -->
 ## 500 + 𝗔𝗿𝘁𝗶𝗳𝗶𝗰𝗶𝗮𝗹 𝗜𝗻𝘁𝗲𝗹𝗹𝗶𝗴𝗲𝗻𝗰𝗲 𝗣𝗿𝗼𝗷𝗲𝗰𝘁 𝗟𝗶𝘀𝘁 𝘄𝗶𝘁𝗵 𝗰𝗼𝗱𝗲
 
 ***500 AI Machine learning Deep learning Computer vision NLP Projects with code* !!!**
 
-![](https://raw.githubusercontent.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code/main/images/Colorful%20Futuristic%20Technology%20Poster.gif)
+![](images/Colorful%20Futuristic%20Technology%20Poster.gif)
 
 Follow me on LinkedIn : [![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashishpatel2604/)
 
@@ -82,7 +83,7 @@ Follow me on LinkedIn : [![](https://img.shields.io/badge/LinkedIn-0077B5?style=
 | 70.   | 80 + Computer vision Learning code                           | [👆](https://github.com/spmallick/learnopencv)                |
 | 71.   | Deep learning Treasure                                       | [👆](https://github.com/kmario23/deep-learning-drizzle)       |
 | 72    | Data Analysis and Machine learning Projects                  | [👆](https://github.com/rhiever/Data-Analysis-and-Machine-Learning-Projects) |
-| 73    | AI Projects                                                  | [👆](https://github.com/StevenLei2017/AI_projects)            |
+| 73    | AI Projects                                                  | [👆](https://github.com/leikunx/AI_projects)            |
 | 74    | Kaggle projects collection                                   | [👆](https://github.com/alexattia/Data-Science-Projects)      |
 | 75    | Unique AI projects                                           | [👆](https://github.com/robsalgado/personal_data_science_projects) |
 | 76    | Data Science Project Collection                              | [👆](https://github.com/tuangauss/DataScienceProjects)        |
@@ -101,9 +102,9 @@ Follow me on LinkedIn : [![](https://img.shields.io/badge/LinkedIn-0077B5?style=
 | 89    | SOTA Models(State of the Art Results)                        | [👆](https://github.com/RedditSota/state-of-the-art-result-for-machine-learning-problems) |
 | 90    | Best AI Papers                                               | [👆](https://github.com/louisfb01/Best_AI_paper_2020)         |
 | 91    | Generative Adversarial nets                                  | [👆](https://github.com/zhangqianhui/AdversarialNetsPapers)   |
-| 92    | Computer Vision Paper with Code                              | [👆](https://github.com/DWCTOD/CVPR2022-Papers-with-Code-Demo) |
+| 92    | Computer Vision Paper with Code                              | [👆](https://github.com/DWCTOD/CVPR2024-Papers-with-Code-Demo) |
 | 93    | NILMS Paper with code                                        | [👆](https://github.com/klemenjak/nilm-papers-with-code)      |
-| 94    | 3D Computer Vision Research Projects                         | [👆](https://github.com/Tom-Hardy-3D-Vision-Workshop/awesome-3D-vision) |
+| 94    | 3D Computer Vision Research Projects                         | [👆](https://github.com/Hardy-Uint/awesome-3D-vision) |
 | 95    | NLP and Computer Vision Project Collection                   | [👆](https://github.com/NELSONZHAO/zhihu)                     |
 | 96    | Udacity Collection of Computer Vision Projects               | [👆](https://github.com/Bjarten/computer-vision-ND)           |
 | 97    | Zero to Hero Tensorflow Tutorial                             | [👆](https://github.com/mrdbourke/tensorflow-deep-learning)   |
