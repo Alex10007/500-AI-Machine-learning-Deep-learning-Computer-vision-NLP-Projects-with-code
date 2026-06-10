@@ -2,7 +2,8 @@
 
 ***500 AI Machine learning Deep learning Computer vision NLP Projects with code* !!!**
 
-![](images/Colorful%20Futuristic%20Technology%20Poster.gif)
+<!-- ⚡ Bolt Optimization: Set explicit width and height to prevent Cumulative Layout Shift (CLS) -->
+<img src="images/Colorful%20Futuristic%20Technology%20Poster.gif" width="1284" height="908">
 
 Follow me on LinkedIn : [![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashishpatel2604/)
 
