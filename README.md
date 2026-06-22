@@ -2,9 +2,9 @@
 
 ***500 AI Machine learning Deep learning Computer vision NLP Projects with code* !!!**
 
-![](images/Colorful%20Futuristic%20Technology%20Poster.gif)
+<img src="images/Colorful%20Futuristic%20Technology%20Poster.gif" width="1284" height="908" fetchpriority="high" style="max-width: 100%; height: auto;"> <!-- ⚡ Bolt Optimization: Improve LCP and eliminate CLS -->
 
-Follow me on LinkedIn : [![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashishpatel2604/)
+Follow me on LinkedIn : [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" width="91" height="28" alt="LinkedIn Badge">](https://www.linkedin.com/in/ashishpatel2604/) <!-- ⚡ Bolt Optimization: Eliminate CLS -->
 
 ***This list is continuously updated.*** - You can take pull requests and contribute. All Links are tested and working fine. Please ping if any link doesn't work
 
@@ -13,7 +13,7 @@ Follow me on LinkedIn : [![](https://img.shields.io/badge/LinkedIn-0077B5?style=
 | 1     | 365 Days Computer Vision Learning                            | [👆](https://github.com/ashishpatel26/365-Days-Computer-Vision-Learning-Linkedin-Post) |
 | 2     | 125+ NLP Language Models Treasure of Transformers            | [👆](https://github.com/ashishpatel26/Treasure-of-Transformers) |
 | 3     | Andrew NG ML notes                                           | [👆](https://github.com/ashishpatel26/Andrew-NG-Notes)        |
-| 4     | 10 Machine Learning Projects on Time Series Forecasting      | [👆](https://medium.com/coders-camp/10-machine-learning-projects-on-time-seri%20es-forecasting-ee0368420ccd) |
+| 4     | 10 Machine Learning Projects on Time Series Forecasting      | [👆](https://medium.com/coders-camp/10-machine-learning-projects-on-time-series-forecasting-ee0368420ccd) |
 | 5     | 20 Deep Learning Projects Solved and Explained with Python   | [👆](https://thecleverprogrammer.com/2020/11/22/deep-learning-projects-with-python/) |
 | 6     | 20 Machine learning Project                                  | [👆](https://amankharwal.medium.com/20-machine-learning-projects-for-portfolio-81e3dbd167b1) |
 | 7     | 30 Python Project Solved and Explained                       | [👆](https://amankharwal.medium.com/30-python-projects-solved-and-explained-563fd7473003) |
