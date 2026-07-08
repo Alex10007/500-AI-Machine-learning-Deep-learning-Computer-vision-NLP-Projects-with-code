@@ -2,9 +2,11 @@
 
 ***500 AI Machine learning Deep learning Computer vision NLP Projects with code* !!!**
 
-![](images/Colorful%20Futuristic%20Technology%20Poster.gif)
+<!-- ⚡ Bolt Optimization: Added explicit dimensions and high fetchpriority to reduce CLS and improve LCP -->
+<img src="images/Colorful%20Futuristic%20Technology%20Poster.gif" width="1284" height="908" fetchpriority="high" style="max-width: 100%; height: auto;">
 
-Follow me on LinkedIn : [![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashishpatel2604/)
+Follow me on LinkedIn : <!-- ⚡ Bolt Optimization: Added explicit dimensions to prevent CLS -->
+[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" width="91" height="28" style="max-width: 100%; height: auto;">](https://www.linkedin.com/in/ashishpatel2604/)
 
 ***This list is continuously updated.*** - You can take pull requests and contribute. All Links are tested and working fine. Please ping if any link doesn't work
 
